@@ -1,0 +1,15 @@
+# Ignore common Python temporary files
+__pycache__/
+
+# Ignore specific files/directories in A1 that are not desired
+A1/cifar-10-batches-py/
+A1/cifar-10-python.tar.gz
+A1/eecs598/
+A1/knn.ipynb         # If you only want knn.py, not the notebook
+A1/pytorch101.ipynb  # If you only want pytorch101.py, not the notebook
+
+# You might also want to ignore other common files like:
+*.log
+*.DS_Store
+.env
+venv/
