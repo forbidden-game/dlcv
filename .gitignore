@@ -7,6 +7,10 @@ A1/cifar-10-python.tar.gz
 A1/eecs598/
 A1/knn.ipynb         # If you only want knn.py, not the notebook
 A1/pytorch101.ipynb  # If you only want pytorch101.py, not the notebook
+A2/two_layer_net.ipynb
+A2/linear_classifier.ipynb
+A2/challenge_problem.ipynb
+A2/eecs598
 
 # You might also want to ignore other common files like:
 *.log
